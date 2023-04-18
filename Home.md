@@ -7,7 +7,9 @@ Using Steps
 1. Download the file cldup and make it executable:
 
           chmod +x cldup
-   
+   You'd better put cldup in personal bin dir, and add it into PATH:
+<img width="426" alt="Put cldup into bin dir" src="https://user-images.githubusercontent.com/51317982/232660767-bded012f-4926-4c5c-b03a-f719875b49cf.png">
+
 2. Edit the the configurations at the top of cldup
     ```shell
     #1.DIR(s) to be covered
@@ -19,6 +21,10 @@ Using Steps
 3. Run with -u option to create the database. It will take a few minutes to hours, depends on the volume of your files.
 
           cldup -u
+
+<img width="466" alt="截屏2023-04-18 11 09 51" src="https://user-images.githubusercontent.com/51317982/232661392-574f83a5-09d8-4742-a0b7-62e3c0adec7f.png">
+
+
 
 4. Once the database was created, you can :
   use -l options to check if a file is a duplicated one.
@@ -35,3 +41,4 @@ Using Steps
 
           cldup -f *.JPG
     
+
