@@ -8,7 +8,7 @@ Using Steps
 
           chmod +x cldup
    You'd better put cldup in personal bin dir, and add it into PATH:
-<img width="505" alt="Put cldup into bin dir" src="https://user-images.githubusercontent.com/51317982/232663018-9ad0e4ea-e7ae-4fb4-ba66-08b51c029edd.png">
+<img width="562" alt="Put cldup in ~/bin" src="https://user-images.githubusercontent.com/51317982/232678027-562aa414-8a4f-4bd9-919f-d3a28c3f8903.png">
 
 2. Edit the the configurations at the top of cldup
     ```shell
@@ -22,7 +22,8 @@ Using Steps
 
           cldup -u
 
-<img width="505" alt="run cldup -u command" src="https://user-images.githubusercontent.com/51317982/232663199-1b4375f0-8167-4343-831f-24c16d280135.png">
+<img width="567" alt="run cldup -u command" src="https://user-images.githubusercontent.com/51317982/232678127-a515b5a1-78b3-4d1e-a88d-297529ea0bc5.png">
+
 
 
 4. Once the database was created, you can :
@@ -31,21 +32,21 @@ Using Steps
          cldup -l IMG_3456.JPG
          cldup -l *
 
-<img width="694" alt="cldup -l to list" src="https://user-images.githubusercontent.com/51317982/232663322-a0bb2c02-f95b-441b-b7fc-1b87820f48f7.png">
+<img width="824" alt="cldup -l to list" src="https://user-images.githubusercontent.com/51317982/232678187-efb9c9c0-4b3c-43c6-bb66-8912b65579f4.png">
 
   >> use curl to clean up (delete with prompt) duplicate files.
   
           cldup IMG_3456.JPG
           cldup *
 
-  
-<img width="512" alt="cldup FILENAMES to clean up the files" src="https://user-images.githubusercontent.com/51317982/232662046-57067929-0340-4702-a3f4-03343f92ef6c.png">
 
+<img width="824" alt="cldup FILENAMES to clean up the files" src="https://user-images.githubusercontent.com/51317982/232678258-fced1221-a85d-4fdf-b745-365f41c9fb3f.png">
 
-  >> use curl -f * to clean up files quickly(delete duplicated files with out prompt).
+  >> use curl -f * to clean up files quickly(delete duplicated files without prompt).
 
           cldup -f *.JPG
     
-<img width="512" alt="cldup -f FILENAMES to clean up the files quietly" src="https://user-images.githubusercontent.com/51317982/232662173-8b64f1a0-0142-437c-b3b7-24a4266f95b6.png">
+
+<img width="453" alt="cldup -f FILENAMES to clean up the files quietly" src="https://user-images.githubusercontent.com/51317982/232678325-2b0dd79e-974b-47bc-bc4e-a2ed53dfe536.png">
 
 
