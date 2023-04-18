@@ -8,7 +8,7 @@ Using Steps
 
           chmod +x cldup
    You'd better put cldup in personal bin dir, and add it into PATH:
-<img width="426" alt="Put cldup into bin dir" src="https://user-images.githubusercontent.com/51317982/232660767-bded012f-4926-4c5c-b03a-f719875b49cf.png">
+<img width="505" alt="Put cldup into bin dir" src="https://user-images.githubusercontent.com/51317982/232663018-9ad0e4ea-e7ae-4fb4-ba66-08b51c029edd.png">
 
 2. Edit the the configurations at the top of cldup
     ```shell
@@ -22,8 +22,7 @@ Using Steps
 
           cldup -u
 
-<img width="466" alt="run cldup -u command" src="https://user-images.githubusercontent.com/51317982/232661392-574f83a5-09d8-4742-a0b7-62e3c0adec7f.png">
-
+<img width="505" alt="run cldup -u command" src="https://user-images.githubusercontent.com/51317982/232663199-1b4375f0-8167-4343-831f-24c16d280135.png">
 
 
 4. Once the database was created, you can :
@@ -32,9 +31,7 @@ Using Steps
          cldup -l IMG_3456.JPG
          cldup -l *
 
-    
-<img width="699" alt="cldup -l to list" src="https://user-images.githubusercontent.com/51317982/232661835-622b4fcf-270e-492a-b455-9050efeb5038.png">
-
+<img width="694" alt="cldup -l to list" src="https://user-images.githubusercontent.com/51317982/232663322-a0bb2c02-f95b-441b-b7fc-1b87820f48f7.png">
 
   >> use curl to clean up (delete with prompt) duplicate files.
   
