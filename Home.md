@@ -34,7 +34,7 @@ Using Steps
 
 <img width="824" alt="cldup -l to list" src="https://user-images.githubusercontent.com/51317982/232678187-efb9c9c0-4b3c-43c6-bb66-8912b65579f4.png">
 
-  >> use curl to clean up (delete with prompt) duplicate files.
+  >> use cldup to clean up (delete with prompt) duplicate files.
   
           cldup IMG_3456.JPG
           cldup *
@@ -42,7 +42,7 @@ Using Steps
 
 <img width="824" alt="cldup FILENAMES to clean up the files" src="https://user-images.githubusercontent.com/51317982/232678258-fced1221-a85d-4fdf-b745-365f41c9fb3f.png">
 
-  >> use curl -f * to clean up files quickly(delete duplicated files without prompt).
+  >> use cldup -f * to clean up files quickly(delete duplicated files without prompt).
 
           cldup -f *.JPG
     
